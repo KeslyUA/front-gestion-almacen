@@ -1,9 +1,10 @@
-<div>
+<body>
     <p>Iniciar sesion</p>
 
     <div>
-        <input type="text" [(ngModel)]="correo">Correo
-        <input type="text" [(ngModel)]="contrasena">Contraseña
+        <input type="email" [(ngModel)]="correo" placeholder="Correo" required>
+        
+        <input type="text" [(ngModel)]="contrasena" placeholder="Contraseña" required>
         <button (click)="registrar()">Ingresar</button>
     </div>
-</div>
+</body>
